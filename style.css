@@ -1,0 +1,33 @@
+:root { --navy: #081a2b; --mint: #2fd6b5; --bg: #f3f7f8; --ink: #13222f; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+
+header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 6%; background: var(--navy); }
+.logo { color: #fff; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.logo span { color: var(--mint); }
+nav ul { display: flex; gap: 1.5rem; list-style: none; }
+nav a, footer a { color: #fff; text-decoration: none; }
+nav a:hover, footer a:hover { color: var(--mint); }
+
+.hero { text-align: center; padding: 80px 20px; color: #fff; background: linear-gradient(160deg, var(--navy), #0b5c58); }
+.hero h1 { max-width: 750px; margin: 0 auto 1rem; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.2; }
+.hero p { max-width: 550px; margin: 0 auto 2rem; }
+.btn { display: inline-block; padding: .9rem 2rem; border-radius: 8px; background: var(--mint); color: var(--navy); font-weight: 700; text-decoration: none; }
+.btn:hover { background: #fff; }
+
+.offerings { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+.offerings h2 { text-align: center; margin-bottom: 2rem; font-size: 2rem; }
+.offerings-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.card { padding: 1.5rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 14px rgba(8, 26, 43, .1); transition: transform .2s; }
+.card:hover { transform: translateY(-5px); }
+.icon { font-size: 2rem; }
+
+footer { padding: 2rem 20px; text-align: center; background: var(--navy); color: #fff; }
+.socials { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; margin-bottom: 1rem; }
+
+@media (max-width: 768px) {
+  header { flex-direction: column; gap: .75rem; }
+  nav ul { gap: 1rem; }
+  .offerings-grid { grid-template-columns: 1fr; }
+}
